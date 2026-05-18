@@ -1,0 +1,27 @@
+p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    background-color:rgb(60, 165, 60)
+
+}
+ul{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: greenyellow;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxZ3AzmtWaoMZ0WWXT-yszDnfawyqAVSLiWw&s);
+    background-position: right;
+    background-size: 180px;
+    background-repeat: no-repeat
+
+
+    
+
+}
+ul:hover{
+    background-color: rgb(216, 129, 15);
+}
+h1, h2{
+    font-family: 'Times New Roman', Times, serif;
+    color:blueviolet
+}
